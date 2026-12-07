@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tushar Nadavadekar · ML &amp; Data Engineer</title>
+  <meta name="description" content="Tushar Nadavadekar — final-year Computer Engineering student building fraud-detection models and data-validation pipelines. Portfolio painted live, after Van Gogh's The Starry Night.">
+  <meta property="og:title" content="Tushar Nadavadekar · ML & Data Engineer">
+  <meta property="og:description" content="Fraud analytics, validation pipelines, Azure & Databricks. A portfolio under a living starry sky.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0b1a3a">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1a3a'/%3E%3Ccircle cx='32' cy='32' r='11' fill='%23f2c14e'/%3E%3Ccircle cx='32' cy='32' r='19' fill='none' stroke='%23f2c14e' stroke-width='3' stroke-dasharray='5 4'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <canvas id="land" aria-hidden="true"></canvas>
+  <div class="veil" id="veil" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a class="brand" href="#top">Tushar Nadavadekar</a>
+    <nav aria-label="Sections">
+      <a href="#profile">Profile</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a class="cta" href="#contact">Get in touch</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top">
+      <div class="hero-inner">
+        <p class="kicker">Portfolio · Thane, Maharashtra</p>
+        <h1 class="name"><span>Tushar</span><span class="it">Nadavadekar</span></h1>
+        <p class="role">ML &amp; Data Engineer: fraud analytics, validation pipelines, Azure.</p>
+        <p class="hint">Move through the sky · click to paint a star · hover a star to travel</p>
+      </div>
+      <div class="star-nav" id="starNav" aria-label="Star map of sections"></div>
+      <div class="caption">
+        <span>After Vincent van Gogh, <em>The Starry Night</em>, 1889</span>
+        <span>Painted live in your browser</span>
+      </div>
+      <a class="scroll-cue" href="#profile"><span>Scroll to open</span><i></i></a>
+    </section>
+
+    <!-- ============ I. PROFILE ============ -->
+    <section class="chapter" id="profile">
+      <header class="ch-head reveal">
+        <span class="numeral">I</span>
+        <h2>Profile</h2>
+        <p class="lede">I build models that catch what doesn't belong, and the pipelines that prove the answer is right.</p>
+      </header>
+
+      <div class="trio">
+        <article class="panel reveal">
+          <span class="idx">01 · Who</span>
+          <p>Final-year B.Tech Computer Engineering student at Ramrao Adik Institute of Technology, graduating in 2027 with a <b>9.40 CGPA</b>.</p>
+        </article>
+        <article class="panel reveal">
+          <span class="idx">02 · What</span>
+          <p>Fraud-detection modelling, data validation and analytics. Most recently, a vision-language extraction workflow with operator review and audit trails.</p>
+        </article>
+        <article class="panel reveal">
+          <span class="idx">03 · Next</span>
+          <p>Looking for roles in <b>transaction monitoring, rule validation and fraud analytics</b>. Available to work from the office in Navi Mumbai.</p>
+        </article>
+      </div>
+
+      <div class="stats reveal">
+        <div class="stat"><b data-count="9.40" data-dec="2">0</b><span>CGPA</span></div>
+        <div class="stat"><b data-count="0.947" data-dec="3">0</b><span>Fraud ROC-AUC</span></div>
+        <div class="stat"><b data-count="4" data-suffix="×">0</b><span>Faster inference</span></div>
+        <div class="stat"><b data-count="3">0</b><span>Certifications</span></div>
+      </div>
+
+      <div class="edu reveal">
+        <h3>Education</h3>
+        <ul>
+          <li><span>Ramrao Adik Institute of Technology</span><span>B.Tech Computer Engineering · CGPA 9.40</span><span>2023 – 2027</span></li>
+          <li><span>Arya Gurukul International College</span><span>HSC, Grade 12 · 71%</span><span>2023</span></li>
+          <li><span>D.A.V. Public School</span><span>CBSE, Grade 10 · 93.33%</span><span>2021</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ II. EXPERIENCE ============ -->
+    <section class="chapter" id="experience">
+      <header class="ch-head reveal">
+        <span class="numeral">II</span>
+        <h2>Experience</h2>
+        <p class="lede">Putting a vision-language model to work on a factory floor.</p>
+      </header>
+
+      <article class="panel feature reveal">
+        <div class="feature-text">
+          <p class="meta">MDIAS India Pvt. Ltd. · Pune · May – Sep 2026</p>
+          <h3>Artificial Intelligence Intern, Controls Department</h3>
+          <ul>
+            <li>Contributed to an industrial <b>Material Identification System</b> that reads tag and barcode data with an on-premises vision-language model quantized to <b>4-bit precision</b>.</li>
+            <li>Designed <b>JSON extraction and validation workflows</b> with operator review, audit trails, dashboards and source-image traceability.</li>
+            <li>Cut per-image processing time from <b>~32s to ~8s</b> using SDPA and draft JPEG decoding.</li>
+            <li>Added constrained prompts and regex checks to validate the structured output.</li>
+          </ul>
+          <div class="chips"><span>Vision-Language Models</span><span>PyTorch</span><span>Transformers</span><span>OpenCV</span><span>JSON validation</span></div>
+        </div>
+        <figure class="fig">
+          <figcaption>FIG. 01: Per-image processing time</figcaption>
+          <div class="bars">
+            <div class="bar-row"><span>Before</span><div class="bar"><i style="--w:100%"></i></div><b>32s</b></div>
+            <div class="bar-row"><span>After</span><div class="bar"><i class="gold" style="--w:25%"></i></div><b>8s</b></div>
+          </div>
+          <p class="fig-note">4× faster with SDPA attention and draft JPEG decoding.</p>
+        </figure>
+      </article>
+    </section>
+
+    <!-- ============ III. PROJECTS ============ -->
+    <section class="chapter" id="projects">
+      <header class="ch-head reveal">
+        <span class="numeral">III</span>
+        <h2>Projects</h2>
+        <p class="lede">Built end to end, from raw records to a number I can defend.</p>
+      </header>
+
+      <article class="panel feature reveal">
+        <div class="feature-text">
+          <p class="meta">01 / 02 · PyTorch · LightGBM · XGBoost · CatBoost · Optuna · 2026</p>
+          <h3>Fraud Detection Prediction Model</h3>
+          <p class="sub">Finding 1.67% of transactions in a haystack.</p>
+          <ul>
+            <li>Built an end-to-end fraud-classification pipeline with feature engineering and fold-specific preprocessing for a <b>1.67% fraud rate</b>.</li>
+            <li>Ran stratified 5-fold cross-validation over a PyTorch MLP, LightGBM, XGBoost and CatBoost.</li>
+            <li>Tuned LightGBM with Optuna to reach <b>0.94713 ROC-AUC</b>.</li>
+          </ul>
+          <div class="chips"><span>Imbalanced learning</span><span>Stratified CV</span><span>Gradient boosting</span><span>Optuna</span></div>
+        </div>
+        <figure class="fig">
+          <figcaption>FIG. 02: ROC curve, AUC 0.947</figcaption>
+          <svg class="roc" viewBox="0 0 220 220" role="img" aria-label="ROC curve bending toward the top-left corner, area under curve 0.947">
+            <g class="grid"><path d="M20 200H200M20 155H200M20 110H200M20 65H200M20 20H200M20 20V200M65 20V200M110 20V200M155 20V200M200 20V200"/></g>
+            <path class="diag" d="M20 200L200 20"/>
+            <path class="area" d="M20 200C24 120 36 62 70 40S150 22 200 20V200Z"/>
+            <path class="curve" d="M20 200C24 120 36 62 70 40S150 22 200 20"/>
+            <text x="110" y="216">False positive rate</text>
+            <text x="-110" y="10" transform="rotate(-90)">True positive rate</text>
+          </svg>
+        </figure>
+      </article>
+
+      <article class="panel feature reveal">
+        <div class="feature-text">
+          <p class="meta">02 / 02 · Pandas · Scikit-learn · XGBoost · LightGBM · May 2025</p>
+          <h3>Solar Panel Efficiency Prediction</h3>
+          <p class="sub">Three models, one stack, top quartile nationally.</p>
+          <ul>
+            <li>Cleaned and modelled <b>25,000+</b> sensor records, imputing <b>12%</b> missing values and encoding categorical features.</li>
+            <li>Compared XGBoost, LightGBM and stacking regressors. The stacked model had the best RMSE and placed in the <b>top quartile</b> of a national hackathon.</li>
+          </ul>
+          <div class="chips"><span>Regression</span><span>Imputation</span><span>Stacking</span><span>Hackathon</span></div>
+        </div>
+        <figure class="fig">
+          <figcaption>FIG. 03: Stacked ensemble</figcaption>
+          <svg class="stack" viewBox="0 0 220 200" role="img" aria-label="Diagram: sensor data feeds XGBoost and LightGBM, whose predictions feed a meta-model">
+            <rect x="60" y="8" width="100" height="30" rx="6"/><text x="110" y="28">25k sensor rows</text>
+            <path d="M85 38L50 74M135 38L170 74"/>
+            <rect x="8" y="74" width="86" height="30" rx="6"/><text x="51" y="94">XGBoost</text>
+            <rect x="126" y="74" width="86" height="30" rx="6"/><text x="169" y="94">LightGBM</text>
+            <path d="M51 104L95 140M169 104L125 140"/>
+            <rect class="hl" x="55" y="140" width="110" height="34" rx="6"/><text x="110" y="162">Meta-model</text>
+            <text class="small" x="110" y="194">best RMSE</text>
+          </svg>
+        </figure>
+      </article>
+    </section>
+
+    <!-- ============ IV. SKILLS ============ -->
+    <section class="chapter" id="skills">
+      <header class="ch-head reveal">
+        <span class="numeral">IV</span>
+        <h2>Skills</h2>
+        <p class="lede">The tools I reach for.</p>
+      </header>
+      <div class="skills">
+        <div class="panel reveal"><h3>Languages</h3><div class="chips"><span>Python</span><span>SQL</span></div></div>
+        <div class="panel reveal"><h3>ML &amp; Data Science</h3><div class="chips"><span>Scikit-learn</span><span>Pandas</span><span>NumPy</span><span>XGBoost</span><span>LightGBM</span><span>CatBoost</span><span>Optuna</span></div></div>
+        <div class="panel reveal"><h3>Deep Learning</h3><div class="chips"><span>PyTorch</span><span>Transformers</span><span>Vision-Language Models</span><span>OpenCV</span></div></div>
+        <div class="panel reveal"><h3>Cloud &amp; Tools</h3><div class="chips"><span>Azure</span><span>Apache Spark</span><span>Databricks</span><span>Power BI</span><span>GitHub</span><span>Excel</span></div></div>
+        <div class="panel reveal"><h3>Databases</h3><div class="chips"><span>Oracle Database</span><span>MongoDB</span></div></div>
+        <div class="panel reveal"><h3>Strong subjects</h3><div class="chips"><span>DBMS</span><span>OOP</span><span>Machine Learning</span></div></div>
+      </div>
+    </section>
+
+    <!-- ============ V. CERTIFICATIONS ============ -->
+    <section class="chapter" id="certifications">
+      <header class="ch-head reveal">
+        <span class="numeral">V</span>
+        <h2>Certifications</h2>
+      </header>
+      <ol class="certs">
+        <li class="reveal"><span class="date">Oct 2026</span><span class="what">Databricks Fundamentals Accreditation</span><span class="who">Databricks</span></li>
+        <li class="reveal"><span class="date">Sep 2026</span><span class="what">Azure AI Apps and Agents Developer Associate</span><span class="who">Microsoft Certified</span></li>
+        <li class="reveal"><span class="date">Aug 2026</span><span class="what">Azure Fundamentals</span><span class="who">Microsoft Certified</span></li>
+      </ol>
+    </section>
+
+    <!-- ============ VI. LEADERSHIP ============ -->
+    <section class="chapter" id="leadership">
+      <header class="ch-head reveal">
+        <span class="numeral">VI</span>
+        <h2>Leadership</h2>
+        <p class="lede">Outside the code: workshops, placements and people.</p>
+      </header>
+      <div class="duo">
+        <article class="panel reveal">
+          <p class="meta">D.Y. Patil University · Mar 2025 – Present</p>
+          <h3>Microsoft Learn Student Ambassador</h3>
+          <p>Organized <b>4+ cloud and AI workshops</b> for <b>100+ students</b>, and helped drive a reported <b>40% rise</b> in participation in campus tech competitions and events.</p>
+        </article>
+        <article class="panel reveal">
+          <p class="meta">RAIT, Training &amp; Placement Cell · Sep 2024 – Present</p>
+          <h3>TPC Database Co-head</h3>
+          <p>Coordinated end-to-end placement drives for <b>200+ students</b> in the 2024–25 batch: liaising with recruiters, scheduling interviews and running training sessions.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ VII. CONTACT ============ -->
+    <section class="chapter contact" id="contact">
+      <header class="ch-head reveal">
+        <span class="numeral">VII</span>
+        <h2>Get in touch</h2>
+        <p class="lede">Hiring for fraud analytics, data or ML roles? I'd like to hear about it.</p>
+      </header>
+      <a class="mail reveal" href="mailto:tusharnadavadekar0105@gmail.com">tusharnadavadekar0105@gmail.com</a>
+      <div class="links reveal">
+        <a href="https://www.linkedin.com/in/tushar-nadavadekar" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="https://github.com/TokiG0" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="https://www.kaggle.com/tusharnadavadekar" target="_blank" rel="noopener">Kaggle ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span>© 2026 Tushar Nadavadekar</span>
+    <span>Sky after Vincent van Gogh · painted with canvas and curiosity</span>
+  </footer>
+
+  <script src="js/sky.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
